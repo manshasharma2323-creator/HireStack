@@ -4,13 +4,12 @@ A high-performance, monolithic **Competitive Programming & Real-Time Technical I
 
 ---
 
-### 🚀 Live Deployed Platform
-> **Production Live Link:** [https://tag-coding-platform1.onrender.com/](https://tag-coding-platform1.onrender.com/)
+
 
 ---
 
 ## 👨‍💻 Creator & Author
-* **Gangadhar** — [GitHub: Gangadhar017](https://github.com/Gangadhar017)
+* **Mansha Sharma** — [GitHub: manshasharma2323-creator](https://github.com/manshasharma2323-creater)
 
 ---
 
