@@ -9,7 +9,7 @@ A high-performance, monolithic **Competitive Programming & Real-Time Technical I
 ---
 
 ## 👨‍💻 Creator & Author
-* **Mansha Sharma** — [GitHub: manshasharma2323-creator](https://github.com/manshasharma2323-creator/HireStack)
+* **Gangadhar** — [GitHub: Gangadhar017](https://github.com/Gangadhar017)
 
 ---
 
